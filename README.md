@@ -713,4 +713,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/nausinfatma/Leetcode_solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/nausinfatma/Leetcode_solutions/tree/master/1148-article-views-i) |
 | [1179-reformat-department-table](https://github.com/nausinfatma/Leetcode_solutions/tree/master/1179-reformat-department-table) |
+| [1211-queries-quality-and-percentage](https://github.com/nausinfatma/Leetcode_solutions/tree/master/1211-queries-quality-and-percentage) |
 <!---LeetCode Topics End-->
