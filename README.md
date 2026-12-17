@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 | [0624-maximum-distance-in-arrays](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0636-exclusive-time-of-functions](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0636-exclusive-time-of-functions) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 | [0867-transpose-matrix](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0867-transpose-matrix) |
 ## Bit Manipulation
 |  |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0477-total-hamming-distance](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0477-total-hamming-distance) |
 | [0491-non-decreasing-subsequences](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0526-beautiful-arrangement) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Sorting
 |  |
 | ------- |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0553-optimal-division](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0553-optimal-division) |
 | [0576-out-of-boundary-paths](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0576-out-of-boundary-paths) |
 | [0583-delete-operation-for-two-strings](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0583-delete-operation-for-two-strings) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0526-beautiful-arrangement) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -492,11 +496,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0518-coin-change-ii) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0518-coin-change-ii) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Quickselect
 |  |
 | ------- |
@@ -624,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0397-integer-replacement](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0397-integer-replacement) |
 | [0464-can-i-win](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0464-can-i-win) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Union-Find
 |  |
 | ------- |
@@ -660,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0473-matchsticks-to-square) |
 | [0526-beautiful-arrangement](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0526-beautiful-arrangement) |
+| [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 ## Rejection Sampling
 |  |
 | ------- |
