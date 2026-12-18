@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0624-maximum-distance-in-arrays](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0636-exclusive-time-of-functions](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0636-exclusive-time-of-functions) |
 | [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
+| [0641-design-circular-deque](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0641-design-circular-deque) |
 | [0867-transpose-matrix](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0867-transpose-matrix) |
 ## Bit Manipulation
 |  |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0384-shuffle-an-array) |
 | [0535-encode-and-decode-tinyurl](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0535-encode-and-decode-tinyurl) |
 | [0622-design-circular-queue](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0641-design-circular-deque) |
 ## Iterator
 |  |
 | ------- |
@@ -517,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0445-add-two-numbers-ii) |
 | [0622-design-circular-queue](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0641-design-circular-deque) |
 ## DP on Trees
 |  |
 | ------- |
@@ -527,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0341-flatten-nested-list-iterator) |
 | [0622-design-circular-queue](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0641-design-circular-deque) |
 ## Simulation
 |  |
 | ------- |
