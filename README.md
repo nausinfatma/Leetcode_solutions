@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0636-exclusive-time-of-functions](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0636-exclusive-time-of-functions) |
 | [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 | [0641-design-circular-deque](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0641-design-circular-deque) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0867-transpose-matrix](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0867-transpose-matrix) |
 ## Bit Manipulation
 |  |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0539-minimum-time-difference) |
 | [0611-valid-triangle-number](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0621-task-scheduler) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 ## Counting Sort
 |  |
 | ------- |
@@ -275,11 +277,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0576-out-of-boundary-paths](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0576-out-of-boundary-paths) |
 | [0583-delete-operation-for-two-strings](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 ## Matrix
 |  |
 | ------- |
@@ -480,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0624-maximum-distance-in-arrays) |
+| [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 ## Monotonic Stack
 |  |
 | ------- |
