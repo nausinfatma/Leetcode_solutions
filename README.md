@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 | [0641-design-circular-deque](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0641-design-circular-deque) |
 | [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0648-replace-words](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0648-replace-words) |
 | [0867-transpose-matrix](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0867-transpose-matrix) |
 ## Bit Manipulation
 |  |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0567-permutation-in-string) |
 | [0609-find-duplicate-file-in-system](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0609-find-duplicate-file-in-system) |
 | [0621-task-scheduler](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0621-task-scheduler) |
+| [0648-replace-words](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0648-replace-words) |
 ## String
 |  |
 | ------- |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0609-find-duplicate-file-in-system](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0609-find-duplicate-file-in-system) |
 | [0640-solve-the-equation](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0640-solve-the-equation) |
 | [0647-palindromic-substrings](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0647-palindromic-substrings) |
+| [0648-replace-words](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0648-replace-words) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -619,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0386-lexicographical-numbers) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0648-replace-words](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0648-replace-words) |
 ## Recursion
 |  |
 | ------- |
