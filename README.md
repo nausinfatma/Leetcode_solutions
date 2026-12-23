@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0638-shopping-offers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0647-palindromic-substrings) |
+| [0650-2-keys-keyboard](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0650-2-keys-keyboard) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0593-valid-square](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0593-valid-square) |
 | [0633-sum-of-square-numbers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0633-sum-of-square-numbers) |
 | [0640-solve-the-equation](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0640-solve-the-equation) |
+| [0650-2-keys-keyboard](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0650-2-keys-keyboard) |
 ## Stack
 |  |
 | ------- |
