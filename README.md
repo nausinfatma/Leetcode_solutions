@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0609-find-duplicate-file-in-system](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0609-find-duplicate-file-in-system) |
 | [0621-task-scheduler](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0621-task-scheduler) |
 | [0648-replace-words](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0648-replace-words) |
+| [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
 ## String
 |  |
 | ------- |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0538-convert-bst-to-greater-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0538-convert-bst-to-greater-tree) |
 | [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0558-logical-or-of-two-binary-grids-represented-as-quad-trees) |
 | [0606-construct-string-from-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0606-construct-string-from-binary-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0538-convert-bst-to-greater-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0538-convert-bst-to-greater-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0606-construct-string-from-binary-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0565-array-nesting) |
 | [0606-construct-string-from-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0606-construct-string-from-binary-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
 ## Breadth-First Search
 |  |
 | ------- |
