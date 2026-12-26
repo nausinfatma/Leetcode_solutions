@@ -368,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0606-construct-string-from-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0654-maximum-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0654-maximum-binary-tree) |
+| [0655-print-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0655-print-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -389,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0606-construct-string-from-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0654-maximum-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0654-maximum-binary-tree) |
+| [0655-print-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0655-print-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -412,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0565-array-nesting](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0565-array-nesting) |
 | [0606-construct-string-from-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0652-find-duplicate-subtrees) |
+| [0655-print-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0655-print-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -426,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0547-number-of-provinces) |
+| [0655-print-binary-tree](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0655-print-binary-tree) |
 ## Graph Theory
 |  |
 | ------- |
