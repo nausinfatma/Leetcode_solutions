@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0665-non-decreasing-array](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0665-non-decreasing-array) |
+| [0667-beautiful-arrangement-ii](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0667-beautiful-arrangement-ii) |
 | [0867-transpose-matrix](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0867-transpose-matrix) |
 ## Bit Manipulation
 |  |
@@ -489,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0633-sum-of-square-numbers) |
 | [0640-solve-the-equation](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0640-solve-the-equation) |
 | [0650-2-keys-keyboard](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0650-2-keys-keyboard) |
+| [0667-beautiful-arrangement-ii](https://github.com/nausinfatma/Leetcode_solutions/tree/master/0667-beautiful-arrangement-ii) |
 ## Stack
 |  |
 | ------- |
